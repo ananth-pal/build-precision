@@ -11,13 +11,15 @@ const address = {
   addressCountry: "IN",
 };
 
+const internationalAreas = ["US", "GB", "DE", "FR", "IT", "NL", "SE", "JP", "EU", "Global"];
+
 const contactPoint = {
   "@type": "ContactPoint",
-  contactType: "sales",
+  contactType: "International Sales & RFQ",
   telephone: "+91-86374-81952",
   email: "enquiries@sellvindsgroup.com",
-  areaServed: "Worldwide",
-  availableLanguage: ["English", "Tamil"],
+  areaServed: "Global",
+  availableLanguage: ["English"],
 };
 
 const provider = { "@id": ORG_ID };
@@ -37,17 +39,24 @@ export const organizationSchema = {
   email: "enquiries@sellvindsgroup.com",
   telephone: "+91-86374-81952",
   contactPoint,
+  areaServed: internationalAreas,
   parentOrganization: { "@type": "Organization", name: "Sellvinds Group" },
   knowsAbout: [
-    "Precision CNC machining",
-    "Gear cutting",
-    "Gear grinding",
-    "Hydraulic assembly",
-    "Power take-off (PTO) gearboxes",
-    "Hydraulic spool valves",
-    "Gear pumps",
-    "Contract manufacturing",
+    "Precision CNC Machining",
+    "OEM Contract Manufacturing",
+    "Gear Cutting and Hobbing",
+    "Power Take-Off Gearboxes",
+    "Hydraulic Assemblies",
+    "PPAP and First Article Inspection",
+    "Export Manufacturing",
   ],
+  hasCredential: {
+    "@type": "EducationalOccupationalCredential",
+    credentialCategory: "certification",
+    name: "ISO 9001:2015 Quality Management System",
+    description: "Quality management system certified by Intertek (UKAS-accredited).",
+    recognizedBy: { "@type": "Organization", name: "Intertek" },
+  },
   naics: "332710",
   isicV4: "2592",
   identifier: [
@@ -82,7 +91,7 @@ export const localBusinessSchema = {
   telephone: "+91-86374-81952",
   priceRange: "$$$",
   address,
-  areaServed: "Worldwide",
+  areaServed: internationalAreas,
   contactPoint,
 };
 
@@ -119,7 +128,7 @@ export const serviceSchema = (s: (typeof services)[number]) => ({
   description: s.description,
   url: `${SITE_URL}${s.path}`,
   provider,
-  areaServed: "Worldwide",
+  areaServed: internationalAreas,
   audience: { "@type": "BusinessAudience", audienceType: "OEM manufacturers" },
 });
 

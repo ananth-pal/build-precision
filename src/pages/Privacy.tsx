@@ -10,7 +10,7 @@ import SEO from "@/components/SEO";
 export default function Privacy() {
   return (
     <div className="min-h-screen bg-background">
-      <SEO title="Privacy Policy | Pentagon Machines & Services" description="How Pentagon handles analytics, cookies, and the contact and enquiry data you share with us." />
+      <SEO title="Privacy Policy | Pentagon Machines" description="How Pentagon Machines handles enquiries, analytics and cookies for visitors and international OEM customers." />
       <SiteHeader />
       <PageHero title="Privacy Policy" subtitle="How we handle information you share with us and what we collect through this site." />
       <main className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 prose prose-neutral">

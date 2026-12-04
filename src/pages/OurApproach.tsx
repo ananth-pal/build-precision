@@ -166,7 +166,7 @@ function CredentialCard({ item }: { item: Credential }) {
 export default function WorkingWithPentagon() {
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Our Commitment to OEM Customers | Pentagon Machines & Services" description="How Pentagon works with OEMs: engineering support, quality, industrial responsibility and long-term programme accountability." />
+      <SEO title="OEM Contract Manufacturing Support | Pentagon Machines" description="DFM, PPAP, prototyping, validation and scalable production support for international OEM sourcing and long-term export manufacturing programmes." />
       <SiteHeader />
       <PageHero title="Working with Pentagon" subtitle="Pentagon treats each engagement as long-term production work. We give design feedback before tooling starts, add machinery when a part requires it, and keep traceability standard on every assembly. Our longest and largest customer relationship runs to almost 3 decades." />
       <main className="flex-1">

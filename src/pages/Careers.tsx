@@ -38,7 +38,7 @@ export default function Careers() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Careers for Engineering Trainees & Freshers | Pentagon Machines & Services" description="Engineering trainees and freshers: send your resume to join a family-run precision manufacturer in Chennai." />
+      <SEO title="Engineering Careers | Pentagon Machines" description="Engineering trainees, freshers and experienced machinists can share their details to join Pentagon's precision manufacturing team in Chennai." />
       <SiteHeader />
       <PageHero
         title="Careers at Pentagon"

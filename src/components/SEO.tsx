@@ -10,10 +10,11 @@ type Props = {
   description: string;
   image?: string;
   type?: "website" | "article";
+  noIndex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 };
 
-const SEO = ({ title, description, image, type = "website", jsonLd }: Props) => {
+const SEO = ({ title, description, image, type = "website", noIndex = false, jsonLd }: Props) => {
   const { pathname } = useLocation();
   const url = `${SITE_URL}${pathname}`;
   const ogImage = image ?? DEFAULT_IMAGE;
@@ -22,7 +23,13 @@ const SEO = ({ title, description, image, type = "website", jsonLd }: Props) => 
     <Helmet>
       <title>{title}</title>
       <meta name="description" content={description} />
+      <meta name="distribution" content="global" />
+      {noIndex && <meta name="robots" content="noindex,follow" />}
       <link rel="canonical" href={url} />
+      <link rel="alternate" hrefLang="en" href={url} />
+      <link rel="alternate" hrefLang="x-default" href={url} />
+      <meta property="og:locale" content="en_US" />
+      <meta property="og:locale:alternate" content="en_GB" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />

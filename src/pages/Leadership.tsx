@@ -77,7 +77,7 @@ function LeaderCard({ leader }: { leader: typeof leaders[0] & { photos?: string[
 export default function Leadership() {
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Leadership Team | Pentagon Machines & Services" description="Second- and third-generation engineering leadership, backed by line managers with two decades or more at the company." />
+      <SEO title="Engineering Leadership | Pentagon Machines" description="Meet the engineering leaders guiding Pentagon's international OEM manufacturing, export growth and long-term customer programmes." />
       <SiteHeader />
       <PageHero title="Leadership" subtitle={"\n"} />
       <main className="flex-1 section-padding">

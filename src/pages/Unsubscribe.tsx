@@ -3,6 +3,7 @@ import { useSearchParams, Link } from "@/lib/router-compat";
 import { supabase } from "@/integrations/supabase/client";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import SEO from "@/components/SEO";
 
 const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string;
 const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string;
@@ -58,6 +59,7 @@ export default function Unsubscribe() {
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
+      <SEO title="Email Preferences | Pentagon Machines" description="Manage your Pentagon Machines email subscription preferences." noIndex />
       <SiteHeader />
       <main className="flex-1 flex items-center justify-center px-4 py-24">
         <div className="max-w-md w-full border border-border rounded-md p-8 bg-card">

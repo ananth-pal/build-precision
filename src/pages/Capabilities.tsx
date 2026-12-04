@@ -81,7 +81,7 @@ const caps: Cap[] = [
 export default function Capabilities() {
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Precision CNC Machining & Gear Cutting Capabilities | Pentagon Machines & Services" description="CNC machining, gear cutting and tested assembly in steel, cast iron and alloys. Medium-volume OEM work with full traceability, from Chennai." jsonLd={[
+      <SEO title="CNC Machining & Gear Cutting for OEMs | Pentagon Machines" description="Export-ready CNC machining, gear cutting and tested assembly for global OEMs, with DFM support, PPAP documentation and full traceability." jsonLd={[
         ...services.map(serviceSchema),
         { "@context": "https://schema.org", "@type": "CollectionPage", name: "Capabilities", url: `${SITE_URL}/capabilities`, about: { "@id": ORG_ID }, mainEntity: { "@type": "ItemList", itemListElement: services.map((s, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE_URL}${s.path}`, name: s.name })) } },
       ]} />

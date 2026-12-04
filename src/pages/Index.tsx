@@ -71,7 +71,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Precision Contract Manufacturer in Chennai, India | Pentagon Machines & Services" description="Precision machining, gear cutting and cleanroom assembly for global OEMs. Two plants in Chennai, India, with 45 years of engineering heritage." jsonLd={[organizationSchema, localBusinessSchema]} />
+      <SEO title="Precision CNC Machining & OEM Export | Pentagon Machines" description="Precision CNC machining, gear cutting and cleanroom assembly for global OEMs. ISO 9001:2015 certified export manufacturer in Chennai, India." jsonLd={[organizationSchema, localBusinessSchema]} />
       <SiteHeader />
       <main className="flex-1">
         {/* Hero */}

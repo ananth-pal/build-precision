@@ -10,15 +10,15 @@ export default function CapAssembly() {
   return (
     <div className="min-h-screen flex flex-col">
       <SEO
-        title="Cleanroom Assembly & Functional Testing | Pentagon Machines & Services"
-        description="Cleanroom assembly of PTOs, hydraulic valves and gear pumps up to 30 kg, functionally tested and serialised for traceability on every unit."
+        title="Cleanroom Assembly for Global OEMs | Pentagon Machines"
+        description="Cleanroom assembly and functional testing of PTO gearboxes, hydraulic valves and gear pumps for global OEMs, with serialized traceability."
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Cleanroom Assembly & Testing",
           "serviceType": "Contract electromechanical assembly",
-          "provider": { "@type": "Organization", "name": "Pentagon Machines and Services Pvt. Ltd." },
-          "areaServed": "Worldwide",
+          "provider": { "@id": "https://pentagonmachines.in/#organization" },
+          "areaServed": "Global",
           "description": "Integrated electromechanical assemblies up to 30 kg — built in a cleanroom, functionally tested, and serialised for traceability on every unit shipped.",
         }}
       />

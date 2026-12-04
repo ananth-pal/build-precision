@@ -23,7 +23,7 @@ import balancer1 from "@/assets/portfolio/clean/Balancer_1-clean.png.asset.json"
 import gearPumpComponents from "@/assets/portfolio/clean/Gear_pump_components-clean.png.asset.json";
 import ptoShafts from "@/assets/portfolio/clean/Shafts-clean.png.asset.json";
 import SEO from "@/components/SEO";
-import { SITE_URL, ORG_ID } from "@/lib/schema";
+import { services, serviceSchema, SITE_URL, ORG_ID } from "@/lib/schema";
 
 const emergingMarkets = ["Defence", "Aerospace", "Robotics", "Medical"];
 
@@ -50,7 +50,9 @@ const selectedWork: GalleryItem[] = [
 export default function WhatWeMake() {
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Portfolio: PTO Gearboxes, Valves & Gears | Pentagon Machines & Services" description="Selected precision components and assemblies in production for off-highway, commercial vehicle, agriculture and automotive OEMs." jsonLd={{
+      <SEO title="PTO Gearboxes, Valves & Gears for OEMs | Pentagon Machines" description="Explore export-ready PTO gearboxes, hydraulic valves, gear pumps, precision gears and machined housings produced for international OEMs." jsonLd={[
+        ...services.map(serviceSchema),
+        {
         "@context": "https://schema.org",
         "@type": "ItemPage",
         name: "Portfolio",
@@ -66,7 +68,8 @@ export default function WhatWeMake() {
             { "@type": "ListItem", position: 4, item: { "@type": "Product", name: "Precision gears and splined shafts", description: "Spur and helical gears and transmission components.", manufacturer: { "@id": ORG_ID } } },
           ],
         },
-      }} />
+        },
+      ]} />
       <SiteHeader />
       <PageHero
         title="Portfolio"

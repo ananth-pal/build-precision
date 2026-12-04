@@ -41,15 +41,15 @@ export default function Machining() {
   return (
     <div className="min-h-screen flex flex-col">
       <SEO
-        title="Precision CNC Machining Services in Chennai | Pentagon Machines & Services"
-        description="CNC machining of housings, shafts and valve bodies in steel, cast iron and alloys, with in-house fixtures, gauges and DFM support."
+        title="Precision CNC Machining for OEM Export | Pentagon Machines"
+        description="Precision CNC machining of housings, shafts and valve bodies for international OEMs, with in-house tooling, DFM support and PPAP inspection."
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Precision CNC Machining",
           "serviceType": "Contract precision machining",
-          "provider": { "@type": "Organization", "name": "Pentagon Machines and Services Pvt. Ltd." },
-          "areaServed": "Worldwide",
+          "provider": { "@id": "https://pentagonmachines.in/#organization" },
+          "areaServed": "Global",
           "description": "CNC machining of precision components and housings in steel, cast iron, ductile iron, and non-ferrous alloys, with in-house fixtures, gauges, and DFM support.",
         }}
       />

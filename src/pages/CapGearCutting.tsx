@@ -10,15 +10,15 @@ export default function GearCutting() {
   return (
     <div className="min-h-screen flex flex-col">
       <SEO
-        title="Gear Cutting, Hobbing & Grinding Services | Pentagon Machines & Services"
-        description="Spur and helical gears, splined shafts and transmission parts, cut and ground in a dedicated division with in-house profile and lead testing."
+        title="Gear Cutting & Grinding for OEMs | Pentagon Machines"
+        description="Export-quality spur and helical gears, splined shafts and transmission components, with hobbing, shaping, grinding and in-house gear inspection."
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Gear Cutting & Grinding",
           "serviceType": "Precision gear manufacturing",
-          "provider": { "@type": "Organization", "name": "Pentagon Machines and Services Pvt. Ltd." },
-          "areaServed": "Worldwide",
+          "provider": { "@id": "https://pentagonmachines.in/#organization" },
+          "areaServed": "Global",
           "description": "External and internal gears, splined shafts, and transmission components produced in a dedicated gear-cutting division with in-house profile and lead inspection.",
         }}
       />

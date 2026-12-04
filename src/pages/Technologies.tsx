@@ -147,7 +147,7 @@ export default function Technologies() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Means of Production: Machine Tools & Metrology | Pentagon Machines & Services" description="CNC machining centres, gear hobbing, shaping and grinding, CMM and surface metrology across two plants in Ambattur, Chennai." />
+      <SEO title="CNC Machine Tools & Metrology | Pentagon Machines" description="CNC machining centres, gear cutting, grinding, CMM inspection and hydraulic test systems supporting precision export manufacturing in Chennai." />
       <SiteHeader />
       <PageHero
         title="Means of Production"

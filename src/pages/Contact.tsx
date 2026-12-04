@@ -17,7 +17,7 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <SEO title="Contact & Request a Quote (RFQ) | Pentagon Machines & Services" description="Send drawings or an RFQ for precision machining, gear cutting or assembly. Pentagon Machines & Services, Ambattur, Chennai, India." />
+      <SEO title="Request an OEM Manufacturing Quote | Pentagon Machines" description="Send drawings and RFQs for CNC machining, gear cutting or cleanroom assembly to Pentagon's international sales team in Chennai, India." />
       <SiteHeader />
       <PageHero title="Contact / Request a Quote" />
       <main className="flex-1 section-padding">
