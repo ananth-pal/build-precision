@@ -42,7 +42,23 @@ describe("international sitemap", () => {
       expect(loc).toBeTruthy();
       expect(entry).toContain(`<xhtml:link rel="alternate" hreflang="en" href="${loc}"/>`);
       expect(entry).toContain(`<xhtml:link rel="alternate" hreflang="x-default" href="${loc}"/>`);
-      expect(entry).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
     }
+  });
+
+  it("omits modification dates without authoritative page-specific content timestamps", () => {
+    const xml = readFileSync("public/sitemap.xml", "utf8");
+    expect(xml).not.toContain("<lastmod>");
+  });
+
+  it("includes the six primary public paths and excludes private and redirect paths", () => {
+    const xml = readFileSync("public/sitemap.xml", "utf8");
+    const locations = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1] ?? "");
+    for (const path of ["/", "/capabilities", "/means-of-production", "/portfolio", "/about", "/contact"]) {
+      expect(locations).toContain(`https://pentagonmachines.in${path}`);
+    }
+    for (const path of ["/unsubscribe", "/technologies", "/what-we-make"]) {
+      expect(locations).not.toContain(`https://pentagonmachines.in${path}`);
+    }
+    expect(new Set(locations).size).toBe(14);
   });
 });
