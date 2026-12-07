@@ -2,12 +2,13 @@ import { useEffect } from "react";
 import * as CC from "vanilla-cookieconsent";
 import "vanilla-cookieconsent/dist/cookieconsent.css";
 import { loadTrackers, trackPageView } from "@/lib/analytics";
+import { updateGoogleAnalyticsConsent } from "@/lib/google-tag";
 
 /**
  * Cookie consent banner. Two categories: necessary (always) and analytics.
  * When the visitor accepts analytics, we set a localStorage marker and
  * inject GA4 / Clarity / LinkedIn Insight Tag scripts. Nothing tracking-
- * related loads before this point.
+ * related loads before this point except the consent-aware Google container.
  */
 const CookieConsent = () => {
   useEffect(() => {
@@ -65,6 +66,7 @@ const CookieConsent = () => {
 
     function syncConsent() {
       const accepted = CC.acceptedCategory("analytics");
+      updateGoogleAnalyticsConsent(accepted);
       if (accepted) {
         try {
           localStorage.setItem("pentagon_analytics_consent", "granted");
