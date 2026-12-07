@@ -21,7 +21,6 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { GOOGLE_TAG_BOOTSTRAP, GOOGLE_TAG_URL } from "@/lib/google-tag";
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
@@ -60,9 +59,6 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: GOOGLE_TAG_BOOTSTRAP }} />
-        {/* Keep React from hoisting the loader ahead of consent initialization. */}
-        <script async src={GOOGLE_TAG_URL} onLoad={() => {}} />
         <HeadContent />
       </head>
       <body>
